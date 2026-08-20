@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Estudos Front-End</title>
+    <meta name="atividade-verificacao" content="nuvem-azul-27">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="topo">
+        <h1>Guia de Estudos Front-End</h1>
+        <p>Revisando <span class="destaque">HTML e CSS</span> na prática.</p>
+
+        <nav>
+            <a href="#html">HTML</a>
+            <a href="#recursos">Recursos</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#atividade">Aprendizado</a>
+            <a href="#contato">Feedback</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="html" class="card card-html">
+            <h2>HTML: estrutura e conteúdo</h2>
+            <p><strong>HTML</strong> organiza o conteúdo de uma página por meio de tags.</p>
+            <p>Podemos usar <em>ênfase</em>, <mark>destaque</mark> e outros elementos de texto.</p>
+            <hr>
+
+            <h3>Tags que estamos revisando</h3>
+            <ul>
+                <li>Títulos: h1 até h6</li>
+                <li>Parágrafos: p, br e hr</li>
+                <li>Links e imagens: a e img</li>
+                <li>Listas: ul, ol e li</li>
+            </ul>
+
+            <div class="resumo">
+                <p>O HTML é responsável pela <span class="destaque">estrutura</span> do site.</p>
+            </div>
+        </section>
+
+        <section id="recursos" class="card">
+            <h2>Recursos visuais e comparação</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tecnologia</th>
+                        <th>Função</th>
+                        <th>Exemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Estruturar o conteúdo</td>
+                        <td>h1, p, img e table</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Definir o visual</td>
+                        <td>color, margin e display</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Adicionar interatividade</td>
+                        <td>console.log(), alert()</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="projetos" class="card">
+            <h2>Próximos Passos Práticos</h2>
+            <article>
+                <h3>Ideias de Projetos para Praticar</h3>
+                <p>Construir projetos reais ajuda a fixar conceitos importantes de estilização e alinhamento.</p>
+                <ul>
+                    <li class="item-importante">Criar um portfólio pessoal responsivo.</li>
+                    <li>Desenvolver uma página de captura de contatos (Landing Page).</li>
+                    <li class="item-importante">Recriar a interface de um site existente para treinar.</li>
+                    <li>Montar uma galeria de fotos usando Flexbox.</li>
+                </ul>
+                <p>Pronto para começar? Vá direto para o <a href="#contato" class="link-interno">Formulário de feedback</a>.</p>
+            </article>
+        </section>
+
+        <section id="atividade" class="card">
+            <h2>Minha evolução</h2>
+            <article>
+                <h3>O que aprendi nesta revisão</h3>
+                <ol>
+                    <li>Criar a estrutura de uma página.</li>
+                    <li>Organizar informações com tags semânticas.</li>
+                    <li>Aplicar estilos utilizando CSS externo.</li>
+                </ol>
+                <a class="botao-link" href="#topo">Voltar ao topo</a>
+            </article>
+        </section>
+
+        <section id="contato" class="card">
+            <h2>Formulário de feedback</h2>
+            <form id="meuFormulario">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                <label for="turma">Turma / Período:</label>
+                <input type="text" id="turma" name="turma" placeholder="Ex: 2º Ano A" required>
+
+                <label for="mensagem">O que você aprendeu?</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="mensagemSucesso" class="mensagem-sucesso"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Programação Front-End<br>Revisão de HTML e CSS</p>
+    </footer>
+
+    <script>
+        document.getElementById('meuFormulario').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const elementoMensagem = document.getElementById('mensagemSucesso');
+            elementoMensagem.textContent = 'Obrigado pelo feedback!';
+            elementoMensagem.style.display = 'block';
+            
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

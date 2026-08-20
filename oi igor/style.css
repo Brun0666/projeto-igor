@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #24323f;
+    background-color: #eef3f7;
+}
+
+#topo {
+    padding: 32px 20px;
+    color: white;
+    text-align: center;
+    background-color: #176b87;
+}
+
+#topo h1 {
+    margin: 0 0 8px;
+    font-size: 36px;
+}
+
+.destaque {
+    color: #f4c542;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+nav a,
+.botao-link {
+    padding: 10px 16px;
+    color: white;
+    text-decoration: none;
+    background-color: #0d4f66;
+    border-radius: 8px;
+}
+
+nav a:hover,
+.botao-link:hover {
+    background-color: #08394a;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 24px auto;
+}
+
+.card {
+    margin-bottom: 22px;
+    padding: 24px;
+    background-color: white;
+    border-left: 6px solid #176b87;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+/* Item 6: Modificação exclusiva de padding, margin e border para um dos cards */
+.card-html {
+    padding: 36px;
+    margin-bottom: 35px;
+    border: 3px dashed #176b87;
+}
+
+/* Item 5: Nova classe CSS criada para ser aplicada a múltiplos elementos */
+.item-importante {
+    font-weight: bold;
+    color: #176b87;
+    background-color: #f0f7f9;
+}
+
+.link-interno {
+    color: #176b87;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.resumo {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #e2f3f7;
+    border-radius: 8px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 16px auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #b7c5cc;
+}
+
+th {
+    color: white;
+    background-color: #176b87;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #9aacb5;
+    border-radius: 6px;
+}
+
+button {
+    width: 140px;
+    padding: 11px;
+    color: white;
+    cursor: pointer;
+    background-color: #176b87;
+    border: none;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #0d4f66;
+}
+
+footer {
+    padding: 20px;
+    color: white;
+    text-align: center;
+    background-color: #24323f;
+}
+
+/* Estilização da mensagem de agradecimento do feedback */
+.mensagem-sucesso {
+    display: none; /* Começa escondido */
+    margin-top: 15px;
+    padding: 10px;
+    color: #2e7d32; /* Tom de verde escuro legível */
+    background-color: #e8f5e9; /* Fundo verde bem clarinho */
+    border: 1px solid #a5d6a7;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+}
